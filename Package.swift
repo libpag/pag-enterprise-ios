@@ -16,7 +16,7 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "libpag-enterprise",
-            url: "https://github.com/libpag/pag-enterprise-ios/releases/download/4.4.77/libpag_enterprise_4.4.77_ios_arm64_x86_64.zip",
-            checksum: "8427e5771dfe362e7aacc54bb0df8f970583acfc0769b0069ef717f7f82248e2")
+            url: "https://github.com/libpag/pag-enterprise-ios/releases/download/4.5.104/libpag_enterprise_4.5.104_ios_arm64_x86_64.zip",
+            checksum: "b19215bf5d70a1ff2d36b6d882d359861436e90d14a4b890ccc778bc3e0cbbec")
     ]
 )
